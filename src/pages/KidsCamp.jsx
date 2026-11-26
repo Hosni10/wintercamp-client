@@ -81,6 +81,10 @@ const campPlans = [
   },
 ];
 
+const INSIDE_CAMP_URL = "https://www.instagram.com/reel/DgNm4qpNzEl/?fqnt=MWsxczhnbWVjemIweA==";
+const KIDS_FEEDBACK_URL =
+  "https://www.instagram.com/p/DbNYT49DdMb/?img_index=2&cnvx=MWptc3N4cTJxdTV0bQ==";
+
 const campActivities = {
   sports: [
     "Football",
@@ -152,7 +156,7 @@ function KidsCamp() {
   const slides = [
     {
       image: fullImage,
-      title: "Kids Camp",
+      title: "Winter Kids Camp",
       subtitle: "Where Kids Learn , Play & Thrive",
       description:
         "Join our exciting Winter Camp - a program designed to engage kids through a dynamic mix of sports, teamwork, creativity, and fun-filled activities.",
@@ -268,6 +272,24 @@ function KidsCamp() {
               >
                 {slides[currentSlide].buttonText}
               </Button>
+              <div className="flex flex-wrap justify-center gap-4 mt-6">
+                <a
+                  href={INSIDE_CAMP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-white hover:bg-white/90 text-[#ed3227] px-6 py-3 rounded-md font-semibold transition-colors"
+                >
+                  Inside Camp
+                </a>
+                <a
+                  href={KIDS_FEEDBACK_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-white hover:bg-white/90 text-[#ed3227] px-6 py-3 rounded-md font-semibold transition-colors"
+                >
+                  Kids Feedback
+                </a>
+              </div>
             </div>
           </div>
         </div>
