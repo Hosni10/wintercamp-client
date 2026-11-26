@@ -49,7 +49,7 @@ const BookingForm = ({ selectedPlan, selectedLocation, campType, onClose }) => {
   useEffect(() => {
     if (selectedPlan) {
       const isCamp = selectedPlan.description?.toLowerCase().includes("camp");
-      const defaultStartDate = isCamp ? "2025-12-08" : "2025-12-08";
+      const defaultStartDate = isCamp ? "2026-12-14" : "2026-12-14";
       setFormData((prev) => ({ ...prev, startDate: defaultStartDate }));
     }
   }, [selectedPlan]);
@@ -369,7 +369,7 @@ const BookingForm = ({ selectedPlan, selectedLocation, campType, onClose }) => {
     } else if (planName.toLowerCase().includes("full month")) {
       end = addDays(start, 30);
     } else if (planName.toLowerCase().includes("full camp")) {
-      end = new Date("2026-01-02");
+      end = new Date("2026-12-31");
     } else {
       end = addDays(start, 1);
     }
@@ -836,10 +836,10 @@ const BookingForm = ({ selectedPlan, selectedLocation, campType, onClose }) => {
                     type="date"
                     min={
                       selectedPlan?.description?.toLowerCase().includes("camp")
-                        ? "2025-12-08"
-                        : "2025-12-08"
+                        ? "2026-12-14"
+                        : "2026-12-14"
                     }
-                    max="2026-01-02"
+                    max="2026-12-31"
                     value={formData.startDate}
                     onChange={(e) =>
                       setFormData({ ...formData, startDate: e.target.value })

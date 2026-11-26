@@ -34,13 +34,13 @@ const campPlans = [
   {
     name: "1-Day Access",
     description: "Perfect for trying out our winter camp",
-    price: "250",
+    price: "3",
     features: ["Full day camp activities", "Professional supervision" , "Multisports experience"],
   },
   {
     name: "3-Days Access",
     description: "Great for a short camp experience",
-    price: "650",
+    price: "600",
     features: [
       "Multi-sports sessions",
       "Fun challenges & mini competitions",
@@ -50,7 +50,7 @@ const campPlans = [
   {
     name: "5-Days Access",
     description: "Complete winter camp experience",
-    price: "850",
+    price: "750",
     features: [
       "Full day camp activities",
       "Full week activities",
@@ -156,7 +156,7 @@ function KidsCamp() {
       subtitle: "Where Kids Learn , Play & Thrive",
       description:
         "Join our exciting Winter Camp - a program designed to engage kids through a dynamic mix of sports, teamwork, creativity, and fun-filled activities.",
-      badge: "Winter Camp 2025 Registration Open",
+      badge: "Winter Camp 2026 Registration Open",
       buttonText: "Book Now",
       buttonAction: "book",
     },
