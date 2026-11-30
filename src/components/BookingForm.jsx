@@ -120,6 +120,8 @@ const BookingForm = ({ selectedPlan, selectedLocation, campType, onClose }) => {
     "20Kuwaiti": 22.08,
     "POD50@ADSS2025": 50,
     "vipdis15": 15,
+    "1mubadala5": 15,
+    "1adic5": 15,
   };
 
   const handleApplyDiscount = () => {
