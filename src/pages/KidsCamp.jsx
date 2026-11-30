@@ -70,11 +70,11 @@ const campPlans = [
   },
   {
     name: "Full Camp Access",
-    description: "Unlimited access to all camp days and activities",
-    price: "2,560",
+    description: "Access to all 14 camp days and activities",
+    price: "1,960",
     features: [
       "Full day camp activities",
-      "Unlimited access",
+      "14 days access",
       "Personalized coaching",
     ],
     popular: false,

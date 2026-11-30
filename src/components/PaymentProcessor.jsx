@@ -376,7 +376,7 @@ const PaymentProcessor = ({ bookingData, onSuccess, onCancel, onError }) => {
       description = "20 days access within two weeks from start date";
     } else if (planName.toLowerCase().includes("full camp")) {
       end = new Date("2026-12-31");
-      description = "Full camp access (unlimited days)";
+      description = "Full camp access (14 days)";
     } else {
       end = start;
       description = "Access period based on selected plan";
