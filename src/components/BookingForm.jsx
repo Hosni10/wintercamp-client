@@ -124,6 +124,7 @@ const BookingForm = ({ selectedPlan, selectedLocation, campType, onClose }) => {
     "1adic5": 15,
     "1limad5": 15,
     "1adnoc5": 15,
+    "1mazaya5": 15,
   };
 
   const handleApplyDiscount = () => {
